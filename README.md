@@ -1,9 +1,14 @@
 # GlobalbuttonSender
 
-- Rebranding ID: 6812315141173c203d258b60
-- User ID: 67b4710a16213fb1cf51b459
-- App name: GlobalbuttonSender
-- Product name: Button Sender
+GlobalbuttonSender by Startupzila.
 
-App logo: https://api.digibulkmarketing.com/media/uploads/image/80d38688-90c7-4484-b19f-5d9fbe2d2edd.png
-![App Logo](https://api.digibulkmarketing.com/media/uploads/image/80d38688-90c7-4484-b19f-5d9fbe2d2edd.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/6812315141173c203d258b60/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **GlobalbuttonSender** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/6812315141173c203d258b60/releases/latest) and reinstall.
